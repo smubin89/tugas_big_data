@@ -1,0 +1,21 @@
+user_id,username,email,city,tier,join_date,total_purchases,credit_limit
+USR001,Ahmad Fauzi,ahmad.fauzi@email.com,Jakarta,gold,2021-01-15,245,15000000
+USR002,Budi Santoso,budi.santoso@email.com,Surabaya,silver,2021-06-20,112,8000000
+USR003,Citra Dewi,citra.dewi@email.com,Bandung,platinum,2020-03-10,520,25000000
+USR004,Deni Permana,deni.permana@email.com,Medan,regular,2022-02-14,45,3000000
+USR005,Eka Putri,eka.putri@email.com,Semarang,silver,2021-09-05,98,8000000
+USR006,Faisal Rahman,faisal.rahman@email.com,Yogyakarta,regular,2022-07-22,32,3000000
+USR007,Gita Lestari,gita.lestari@email.com,Palembang,gold,2020-11-30,310,15000000
+USR008,Hendra Wijaya,hendra.wijaya@email.com,Makassar,regular,2023-01-05,18,3000000
+USR009,Indah Sari,indah.sari@email.com,Tangerang,silver,2021-04-17,156,8000000
+USR010,Joko Widodo,joko.widodo@email.com,Solo,platinum,2019-08-25,780,25000000
+USR011,Kevin Lim,kevin.lim@email.com,Batam,gold,2020-12-11,289,15000000
+USR012,Linda Wati,linda.wati@email.com,Balikpapan,regular,2022-05-03,67,3000000
+USR013,Muhamad Ali,muhamad.ali@email.com,Bekasi,silver,2021-11-19,134,8000000
+USR014,Novi Andriani,novi.andriani@email.com,Depok,regular,2023-03-28,22,3000000
+USR015,Oscar Prasetyo,oscar.prasetyo@email.com,Bogor,gold,2020-07-14,412,15000000
+USR016,Putri Handayani,putri.handayani@email.com,Cirebon,silver,2022-01-09,89,8000000
+USR017,Rizky Maulana,rizky.maulana@email.com,Indramayu,regular,2023-06-01,15,3000000
+USR018,Sari Utami,sari.utami@email.com,Tasikmalaya,regular,2022-09-16,54,3000000
+USR019,Tono Hartono,tono.hartono@email.com,Pekanbaru,gold,2021-02-28,367,15000000
+USR020,Umar Bakri,umar.bakri@email.com,Pontianak,regular,2023-04-12,29,3000000
